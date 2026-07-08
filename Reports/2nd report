@@ -1,0 +1,2 @@
+During data cleaning some of the columns were string type, however they were meant to be boolean as there were only 2 possible values in those colums.
+So the conversion of datatype from string to boolean took place.
