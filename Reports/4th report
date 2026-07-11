@@ -1,0 +1,3 @@
+Encoding strings as model doesn't understands strings only numerics.
+Feeature selection
+Dropped column G3 as it is the target. Also dropped column G1 and G2, so the model doesn't cheats useing the G1 and G2 as they are highly correlated with G3, we will drop them from the features set.
