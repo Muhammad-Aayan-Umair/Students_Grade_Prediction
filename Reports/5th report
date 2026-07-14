@@ -1,0 +1,14 @@
+1st Model->Linear Regression Model:
+Mean Absolute Error: 1.27
+Mean Squared Error:  3.62
+R2 Score (Variance): 0.79
+
+2nd Model->Decision Tree Regression Model:
+Mean Absolute Error: 1.06
+Mean Squared Error:  4.18
+R2 Score (Variance): 0.76
+
+3rd Model->Random Forest Regression Model
+Mean Absolute Error: 0.87
+Mean Squared Error:  1.75
+R2 Score (Variance): 0.90
