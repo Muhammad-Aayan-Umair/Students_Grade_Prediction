@@ -8,7 +8,19 @@ Mean Absolute Error: 1.06
 Mean Squared Error:  4.18
 R2 Score (Variance): 0.76
 
-3rd Model->Random Forest Regression Model
+3rd Model->Random Forest Regression Model:
 Mean Absolute Error: 0.87
 Mean Squared Error:  1.75
 R2 Score (Variance): 0.90
+
+4th Model->KNeighbour Regression Model:
+Mean Absolute Error: 1.03
+Mean Squared Error:  2.29
+R2 Score (Variance): 0.87
+
+5th Model->Gradient Boosting Regression Model:
+Mean Absolute Error: 0.94
+Mean Squared Error:  2.06
+R2 Score (Variance): 0.88
+
+Best Model->Random Forest Regression Model
